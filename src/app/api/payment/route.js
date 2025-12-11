@@ -16,10 +16,10 @@ export async function POST(req) {
             // merchant: process.env.PAYMENT_API_KEY,
             // merchant: 'sandbox',
             amount: amount,
-            callbackUrl: 'https://aismart.liara.run/api/payout',
-            // callbackUrl: 'http://localhost:3000/api/payout',
-            returnUrl: 'https://aismart.liara.run/payStatus'
-            // returnUrl: 'http://localhost:3000/payStatus'
+            // callbackUrl: 'https://aismart.liara.run/api/payout',
+            callbackUrl: 'http://localhost:3000/api/payout',
+            // returnUrl: 'https://aismart.liara.run/payStatus'
+            returnUrl: 'http://localhost:3000/payStatus'
         })
         const response = await axios.post(url, data);
 
